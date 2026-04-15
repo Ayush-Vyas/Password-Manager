@@ -1,0 +1,37 @@
+# 🔐 Sensitive files (VERY IMPORTANT)
+config.php
+db.php
+db_connection.php
+.env
+
+# 🔑 Secrets / keys
+secret.key
+*.pem
+*.key
+
+# 📁 User data / vault files
+vault/
+passwords/
+data/
+
+# 📦 Dependencies
+vendor/
+
+# 🧾 Logs
+*.log
+*.txt
+
+# 🗄️ Database (optional)
+# *.sql
+
+# 💻 IDE
+.vscode/
+.idea/
+
+# 🖼️ OS
+.DS_Store
+Thumbs.db
+
+# 🔄 Temp
+temp/
+cache/
